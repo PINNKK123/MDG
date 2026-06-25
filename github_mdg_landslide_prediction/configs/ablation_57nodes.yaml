@@ -1,0 +1,29 @@
+# Structural ablation summary template.
+# This file records what each ablation variant removes at a conceptual level.
+
+base:
+  case:
+    node_setting: 57-node landslide case
+    purpose: Structural ablation comparison
+  seed: 42
+  train_ratio: 0.70
+  val_ratio: 0.10
+  test_ratio: 0.20
+  lookback: 8
+  horizon: 1
+
+variants:
+  MDG-full:
+    description: Full MDG model.
+
+  Static-graph MDG:
+    description: Remove sample-level dynamic graph A_dyn.
+
+  Distance-prior MDG:
+    description: Use physical-distance prior only.
+
+  Unified-propagation MDG:
+    description: Trend, periodic, and residual components share one graph propagation path.
+
+  Gate-free MDG:
+    description: Remove dynamic graph fusion gate and spatial/prediction gates.

@@ -1,0 +1,5 @@
+landslide_id,node_id,x,y,lon,lat,pixel_count
+A,1,example_x,example_y,example_lon,example_lat,example_count
+A,2,example_x,example_y,example_lon,example_lat,example_count
+B,1,example_x,example_y,example_lon,example_lat,example_count
+C,1,example_x,example_y,example_lon,example_lat,example_count

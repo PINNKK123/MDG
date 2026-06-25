@@ -1,0 +1,45 @@
+# High-level MDG configuration template.
+# This public file records the experimental protocol and major model modules
+# without exposing implementation-specific tuning details.
+
+seed: 42
+
+# Data split
+train_ratio: 0.70
+val_ratio: 0.10
+test_ratio: 0.20
+
+# Temporal setting
+lookback: 8
+horizon: 1
+
+# Main MDG modules
+use_temporal_decomposition: true
+use_multi_relation_graph: true
+use_sample_dynamic_graph: true
+use_component_guided_propagation: true
+use_gated_fusion: true
+
+# Model and training summary
+model:
+  temporal_encoder: GRU
+  hidden_dim: 64
+  dropout: 0.05
+
+training:
+  optimizer: Adam
+  learning_rate: 1.0e-4
+  batch_size: 16
+  early_stopping: true
+
+# Relation priors
+relation_priors:
+  physical_distance: true
+  data_correlation: true
+  mechanism_similarity: true
+
+# Metrics reported in the paper
+metrics:
+  - MAE
+  - RMSE
+  - R^2

@@ -1,0 +1,4 @@
+Date,node_1,node_2,Daily_Rainfall_mm,Temperature_C,Soil_Moisture_L1_0-7cm,Soil_Moisture_L2_7-28cm,3days_Cumulative_Rainfall_mm,7days_Cumulative_Rainfall_mm,12days_Cumulative_Rainfall_mm,24days_Cumulative_Rainfall_mm,Antecedent_Precipitation_Index,Soil_Moisture_L1_12D_Delta,Soil_Moisture_L2_12D_Delta,Soil_Moisture_Shallow_Avg,trend_node_1,periodic_node_1,residual_node_1,trend_node_2,periodic_node_2,residual_node_2
+2023-01-01,-10.2,-8.7,0.0,12.5,0.21,0.25,2.1,8.4,15.3,25.1,0.32,0.01,0.00,0.23,-9.8,-0.2,-0.2,-8.4,-0.1,-0.2
+2023-01-13,-10.5,-9.0,4.2,11.9,0.23,0.26,5.7,12.8,18.6,29.4,0.38,0.02,0.01,0.245,-10.1,-0.1,-0.3,-8.8,-0.1,-0.1
+
